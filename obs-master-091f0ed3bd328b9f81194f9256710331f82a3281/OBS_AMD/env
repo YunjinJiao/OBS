@@ -1,0 +1,66 @@
+# Alibaba Cloud OSS
+ALIBABA_ACCESS_KEY_ID=
+ALIBABA_ACCESS_KEY_SECRET=
+ALIBABA_ENDPOINT= 
+ALIBABA_BUCKET=
+
+#LANGCHAIN_TRACING_V2="false"
+LANGCHAIN_API_KEY=""
+# LANGCHAIN_PROJECT="Function Testing"
+
+
+# TIMEZONE = Europe/Paris
+
+TIMEZONE = Asia/Shanghai
+BDF_USE_CURRENT_TIME_AS_TIMECODE = True
+
+
+STREAM_URL = rtsp://localhost:8554/mystream
+
+# Redis connection details
+REDIS_HOST = 
+REDIS_PORT = 
+REDIS_PASSWORD = 
+
+
+
+# ElasticSearch credentials
+ELASTICSEARCH_HOST = 
+ELASTICSEARCH_INTERNAL_HOST = 
+ELASTICSEARCH_USER = 
+ELASTICSEARCH_PASSWORD = 
+
+
+
+
+# ALIBABA_CLOUD_STUDIO_BASE_URL
+ALIBABA_CLOUD_STUDIO_API_KEY = 
+ALIBABA_CLOUD_STUDIO_BASE_URL = https://dashscope.aliyuncs.com/compatible-mode/v1
+ALIBABA_CLOUD_STUDIO_LLM_MODEL = qwen-plus
+ALIBABA_CLOUD_STUDIO_VL_MODEL= qwen-vl-plus
+ALIBABA_CLOUD_STUDIO_EMBEDDING_MODEL = text-embedding-v4
+
+
+
+
+
+# INDEX
+# INDEX_FRAMES = frames
+# INDEX_FRAMES_SESSIONS = frames_sessions
+# INDEX_VIDEOSESSIONS = videosessions
+# INDEX_EVENT_UNITS = event_units
+# INDEX_NEWS = news
+# INDEX_RAW_NEWS = news_raw
+# INDEX_TRANSCRIPTIONS = transcriptions
+# INDEX_VIDEOLOGS = videologs
+# INDEX_ARCHIVE_VIDEOLOGS = "archive_videologs"
+
+INDEX_FRAMES = "b2022_abbtest_frames"
+INDEX_FRAMES_SESSIONS = "b2022_abbtest_frames_sessions"
+INDEX_VIDEOSESSIONS = "b2022_abbtest_videosessions"
+INDEX_EVENT_UNITS = "b2022_abbtest_event_units"
+INDEX_NEWS = "b2022_abbtest_news"
+INDEX_RAW_NEWS = "b2022_abbtest_news_raw"
+INDEX_TRANSCRIPTIONS = "b2022_abbtest_transcriptions"
+INDEX_VIDEOLOGS = "b2022_abbtest_videologs"
+INDEX_ARCHIVE_VIDEOLOGS = "b2022_abbtest_archive_videologs"

@@ -1,0 +1,6 @@
+oss2==2.19.0
+pyodbc==5.1.0
+python-dotenv==1.0.1
+qwen_vl_utils==0.0.8
+torch==2.4.1+cu118
+transformers==4.45.0.dev0
